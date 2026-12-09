@@ -1,3 +1,5 @@
+"""Module `04_evaluate_and_export` providing: parse_args, merged_reason_codes, suggested_action, confidence_label, metric_table, make_charts."""
+
 from __future__ import annotations
 
 import argparse
