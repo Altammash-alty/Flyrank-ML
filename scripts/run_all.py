@@ -1,3 +1,5 @@
+"""Module `run_all` providing: run_step, main."""
+
 from __future__ import annotations
 
 import subprocess

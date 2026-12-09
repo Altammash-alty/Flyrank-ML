@@ -1,3 +1,5 @@
+"""Module `ml_utils` providing: ensure_dirs, write_json, read_json, display_path, to_bool_series, normalize."""
+
 from __future__ import annotations
 
 import json

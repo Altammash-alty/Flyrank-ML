@@ -1,3 +1,5 @@
+"""Module `05_build_pdf_report` providing: HorizontalBarChart, load_json, load_queue_rows, format_int, format_float, format_score."""
+
 from __future__ import annotations
 
 import csv
