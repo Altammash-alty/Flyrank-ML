@@ -145,3 +145,28 @@ build on — and the `skills/` folder here is the instruction library for your A
 ---
 
 *Track leads: Mirza Ašćerić (ML) · Hole (data engineering). Code under MIT (see `LICENSE`); data under `DATA_USE.md`.*
+
+## Project Structure
+
+- `.github/`
+- `.gitignore`
+- `01_first_look_and_discovery.ipynb`
+- `02_your_first_readable_model.ipynb`
+- `AGENTS.md`
+- `CLAUDE.md`
+- `data/`
+- `DATA_USE.md`
+- `docs/`
+- `GUIDE.md`
+- `LICENSE`
+- `notebooks/`
+- `outputs/`
+- `README.md`
+- `requirements.txt`
+
+## Setup & Installation
+
+```bash
+python -m venv .venv
+pip install -r requirements.txt
+```
