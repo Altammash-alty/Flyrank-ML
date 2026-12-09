@@ -1,3 +1,5 @@
+"""Module `03_train_model` providing: parse_args, build_feature_matrix, make_client_aware_split, build_models, predict_probability, metric_payload."""
+
 from __future__ import annotations
 
 import argparse

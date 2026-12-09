@@ -1,3 +1,5 @@
+"""Module `01_prepare_features` providing: parse_args, main."""
+
 from __future__ import annotations
 
 import argparse
@@ -142,4 +144,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-

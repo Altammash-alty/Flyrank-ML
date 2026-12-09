@@ -1,3 +1,5 @@
+"""Module `02_baseline_score` providing: parse_args, reason_codes, suggested_action, main."""
+
 from __future__ import annotations
 
 import argparse
